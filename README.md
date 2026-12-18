@@ -30,6 +30,7 @@
 - [WebPageTest](https://www.webpagetest.org/) - Open-source tool for testing and analyzing website performance.
 - [GTmetrix](https://gtmetrix.com/) - Online tool for analyzing and optimizing web page performance.
 - [Pingdom](https://www.pingdom.com/) - Website monitoring and performance testing tool.
+- [SpokesX Video Embed & Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) - Free client-side calculator and code generator comparing eager iframe, click-to-play lite facade, and native HTML5 video byte payloads and Core Web Vitals budgets.
 
 ## Frameworks
 
