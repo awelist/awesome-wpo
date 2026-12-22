@@ -30,6 +30,7 @@
 - [WebPageTest](https://www.webpagetest.org/) - Open-source tool for testing and analyzing website performance.
 - [GTmetrix](https://gtmetrix.com/) - Online tool for analyzing and optimizing web page performance.
 - [Pingdom](https://www.pingdom.com/) - Website monitoring and performance testing tool.
+- [EOSITE Speed Audit](https://eosite.com/tools/speed-audit/) - Free, zero-signup origin TTFB, HTML payload, and security header analyzer.
 
 ## Frameworks
 
