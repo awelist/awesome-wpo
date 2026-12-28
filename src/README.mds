@@ -1,41 +1,59 @@
-doc "Awesome Name" {
+doc "Awesome Web Performance Optimization" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome resources for optimizing web performance.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | - [Articles](#articles)
+  | - [Tools](#tools)
+  | - [Frameworks](#frameworks)
+  | - [Guides](#guides)
+  | - [Books](#books)
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Articles" {
+    | - [High Performance Browser Networking](https://hpbn.co/) - Book by Ilya Grigorik covering web performance optimization techniques.
+    | - [The Critical Request](https://css-tricks.com/the-critical-request/) - Article by Addy Osmani on prioritizing critical resources for faster loading.
+    | - [Web Performance Optimization](https://developers.google.com/web/fundamentals/performance/) - Google's official web performance optimization guide.
+    | - [The Cost of JavaScript](https://v8.dev/blog/cost-of-javascript-2019) - Insights into the impact of JavaScript on web performance.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Tools" {
+    | - [Lighthouse](https://developers.google.com/web/tools/lighthouse) - Auditing tool by Google for measuring web performance and best practices.
+    | - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Tool by Google for analyzing web page performance and suggesting optimizations.
+    | - [WebPageTest](https://www.webpagetest.org/) - Open-source tool for testing and analyzing website performance.
+    | - [GTmetrix](https://gtmetrix.com/) - Online tool for analyzing and optimizing web page performance.
+    | - [Pingdom](https://www.pingdom.com/) - Website monitoring and performance testing tool.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Frameworks" {
+    | - [Next.js](https://nextjs.org/) - React framework with built-in performance optimizations and server-side rendering.
+    | - [Gatsby](https://www.gatsbyjs.com/) - Static site generator known for its speed and performance optimizations.
+    | - [Vue.js](https://vuejs.org/) - Progressive JavaScript framework with performance-focused design principles.
+    | - [Svelte](https://svelte.dev/) - JavaScript framework that compiles components to highly efficient JavaScript code.
+    | - [Nuxt.js](https://nuxtjs.org/) - Universal Vue.js framework for building fast and SEO-friendly applications.
+  }
+
+  section "Guides" {
+    | - [Front-End Performance Checklist](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/) - Comprehensive checklist for optimizing web performance.
+    | - [Performance Budgets 101](https://24ways.org/2016/performance-budgets-101/) - Introduction to setting and maintaining performance budgets.
+    | - [Web Performance Optimization: The Complete Guide](https://www.sitepoint.com/premium/books/web-performance-optimization) - SitePoint's guide covering various web performance optimization techniques.
+    | - [Lazy Loading Images and Video](https://css-tricks.com/lazy-load-images-and-video/) - Tutorial on implementing lazy loading for media assets.
+    | - [Optimizing Fonts for Performance](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization) - Google's guide on optimizing web fonts for performance.
+  }
+
+  section "Books" {
+    | - [High Performance Web Sites](https://www.oreilly.com/library/view/high-performance-web/9780596529307/) - Book by Steve Souders exploring front-end optimization techniques.
+    | - [Even Faster Web Sites](https://www.oreilly.com/library/view/even-faster-web/9780596803772/) - Follow-up book by Steve Souders with additional performance tips and tricks.
+    | - [Speed Up Your Site: Web Site Optimization](https://www.amazon.com/Speed-Up-Your-Site-Optimization/dp/0735713243) - Book by Andrew B. King focusing on web performance optimization strategies.
   }
 
   section "Contribute" {
@@ -46,16 +64,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
